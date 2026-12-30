@@ -1,0 +1,1 @@
+print("I passed your stop because a pigeon waved me through, and I mistook it for the traffic controller.")
