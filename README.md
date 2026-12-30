@@ -1,10 +1,10 @@
-A tiny bus excuse program with five candidate lines and one selected output.
-
-- I passed your stop because a pigeon waved me through, and I mistook it for the traffic controller.
-- I overshot your stop because I stopped to let a duck family cross, and they took the scenic route.
-- I drove past your stop because the traffic light and I were locked in a staring contest.
-- I missed your stop while giving every pothole on the road a gentler ride.
-- I went one stop too far because a street musician and I got distracted by the chorus.
+﻿# Bus Excuse
+- I took the scenic route because my map kept saying "recalculating."
+- I drove past your stop because a pigeon on my dashboard promoted me to express service, and I didn't want to disappoint management.
+- I missed your stop while waiting for a traffic light to finish its dramatic pause.
+- I rolled on because the next stop sign winked first.
+- I overshot because my doors were arguing over who got to be first.
+**Selected** I drove past your stop because a pigeon on my dashboard promoted me to express service, and I didn't want to disappoint management.
 [![make.fun](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64.svg)](https://make.fun/bounty/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64)
 ![rank](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/HANDY2016/bus-excuse/rank.svg)
 ![reward](https://make.fun/badge/u-zbgdsb-your-bus-drove-right-past-your-stop-one-c6b05c64/HANDY2016/bus-excuse/reward.svg)
