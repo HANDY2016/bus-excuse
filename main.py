@@ -1,7 +1,9 @@
-﻿"""Return the bus's one-line excuse."""
+"""Print a one-line excuse from a bus driver."""
+
 
 def excuse():
-    return "I drove past your stop because a pigeon on my dashboard promoted me to express service, and I didn't want to disappoint management."
+    return "I passed your stop because my bus doors called a union meeting and wouldn't let me adjourn."
+
 
 if __name__ == "__main__":
     print(excuse())
